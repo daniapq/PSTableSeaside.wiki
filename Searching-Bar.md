@@ -1,1 +1,1 @@
-#Disable Searching bar
+# Disable Searching bar
