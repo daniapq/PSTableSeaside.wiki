@@ -1,0 +1,1 @@
+PSTableSeaside is a package that you can use to create multiple tables with pagination or searching bar to filter or searching rows in your application.
