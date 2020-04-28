@@ -38,7 +38,9 @@ By default, there is a filter for rows. If you want to customize your filter or 
 ```
 validateFilterOf: anObject
  "Validate the rows that you want to filter in your table"
- 
- ^ aBoolean
-
+ | result |
+ result := "Some filter here"
+ ^ result
 ```
+
+The method must return a boolean value.
